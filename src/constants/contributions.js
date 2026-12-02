@@ -62,3 +62,5 @@ export const CONTRIBUTIONS_DESCRIPTIONS = [
     id: "AlfieJones/theme-toggles",
   },
 ];
+
+export const CONTRIBUTIONS_CACHE_TAG = "github-contributions";

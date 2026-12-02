@@ -1,6 +1,6 @@
 import { GITHUB_API } from "@/constants/global";
 
-export async function fetchGithubGraphQL(query) {
+export async function fetchGithubGraphQL(query, { tags } = {}) {
   try {
     const response = await fetch(`${GITHUB_API}/graphql`, {
       method: "POST",
@@ -9,7 +9,10 @@ export async function fetchGithubGraphQL(query) {
         "Content-Type": "application/json",
       },
       body: JSON.stringify({ query }),
-      next: { revalidate: 43200 }, // 12 hour
+      next: {
+        revalidate: 43200, // 12 hour
+        ...(tags ? { tags } : {}),
+      },
     });
 
     if (!response.ok) {

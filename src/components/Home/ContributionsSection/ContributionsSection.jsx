@@ -1,5 +1,6 @@
 import NumberedHeading from "@/components/Shared/NumberedHeading/NumberedHeading";
 import { getContributionData } from "@/lib/contributions";
+import ContributionsEmptyState from "./ContributionsEmptyState/ContributionsEmptyState";
 import s from "./ContributionsSection.module.scss";
 import ContributionWrapper from "./ContributionWrapper";
 import Panels from "./Panels/Panels";
@@ -13,8 +14,14 @@ const ContributionsSection = ({ contributions = [] }) => {
       <NumberedHeading number="02" title="Where I Have Contributed" />
 
       <div className={s.wrapper}>
-        <TabList contribItems={contribItems} />
-        <Panels contribItems={contribItems} />
+        {contribItems.length === 0 ? (
+          <ContributionsEmptyState />
+        ) : (
+          <>
+            <TabList contribItems={contribItems} />
+            <Panels contribItems={contribItems} />
+          </>
+        )}
       </div>
     </ContributionWrapper>
   );

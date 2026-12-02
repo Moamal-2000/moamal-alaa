@@ -1,5 +1,6 @@
 import {
   CONTRIBUTION_BLACKLIST,
+  CONTRIBUTIONS_CACHE_TAG,
   CONTRIBUTIONS_DESCRIPTIONS,
 } from "@/constants/contributions";
 import { contributionsQuery } from "@/graphql/contributionsQuery";
@@ -80,7 +81,9 @@ export function getContributionData(contributions) {
 }
 
 export async function fetchContributions() {
-  const data = await fetchGithubGraphQL(contributionsQuery);
+  const data = await fetchGithubGraphQL(contributionsQuery, {
+    tags: [CONTRIBUTIONS_CACHE_TAG],
+  });
 
   if (data === null) {
     return [];
