@@ -1,4 +1,4 @@
-const CACHE_NAME = "moamal-alaa-v1.23.6";
+const CACHE_NAME = "moamal-alaa-v1.23.7";
 
 const urlsToCache = [
   "/",
