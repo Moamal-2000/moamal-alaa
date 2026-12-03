@@ -1,3 +1,5 @@
+import { GITHUB_USERNAME } from "./global";
+
 export const NAV_LINKS = [
   { title: "Home", href: "/", id: 0 },
   { title: "About", id: 1 },
@@ -10,7 +12,7 @@ export const SOCIAL_MEDIA = [
   {
     media: "GitHub",
     iconName: "github",
-    url: "https://github.com/Moamal-2000",
+    url: `https://github.com/${GITHUB_USERNAME}`,
     id: 1,
   },
   {

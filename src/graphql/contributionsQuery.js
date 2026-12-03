@@ -1,5 +1,7 @@
+import { GITHUB_USERNAME } from "@/constants/global";
+
 export const contributionsQuery = `{
-  user(login: "Moamal-2000") {
+  user(login: "${GITHUB_USERNAME}") {
     pullRequests(first: 100, states: MERGED, orderBy: {field: CREATED_AT, direction: DESC}) {
       nodes {
         title

@@ -3,6 +3,7 @@ import {
   CONTRIBUTIONS_DESCRIPTIONS,
   FEATURED_CONTRIBUTION_REPOS,
 } from "@/constants/contributions";
+import { GITHUB_USERNAME } from "@/constants/global";
 import { contributionsQuery } from "@/graphql/contributionsQuery";
 import { fetchGithubGraphQL } from "./github/client";
 
@@ -11,7 +12,7 @@ export function filterContributions(contributions) {
     const isAllowed = FEATURED_CONTRIBUTION_REPOS.includes(
       getRepoFullName(contribution),
     );
-    const isMyRepo = contribution.url.includes("Moamal-2000");
+    const isMyRepo = contribution.url.includes(GITHUB_USERNAME);
 
     return isAllowed && !isMyRepo;
   });

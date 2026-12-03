@@ -1,3 +1,5 @@
+import { GITHUB_USERNAME } from "./global";
+
 export const OTHER_PROJECTS_DATA = [
   {
     title: "Custom React Hooks Library",
@@ -5,7 +7,7 @@ export const OTHER_PROJECTS_DATA = [
       "A collection of reusable, documented React hooks with live previews and code highlighting.",
     year: "2024",
     liveUrl: "https://custom-hooks.moamalalaa.com",
-    repoUrl: "https://github.com/Moamal-2000/custom-hooks",
+    repoUrl: `https://github.com/${GITHUB_USERNAME}/custom-hooks`,
     technologies: ["React", "PWA", "JSZip", "syntax highlighter"],
     id: 2,
   },
@@ -20,7 +22,7 @@ export const OTHER_PROJECTS_DATA = [
     ),
     year: "2024",
     liveUrl: "https://aster-information.moamalalaa.com",
-    repoUrl: "https://github.com/Moamal-2000/aster-information",
+    repoUrl: `https://github.com/${GITHUB_USERNAME}/aster-information`,
     technologies: ["React", "React Router Dom", "Sass"],
     id: 3,
   },
@@ -30,7 +32,7 @@ export const OTHER_PROJECTS_DATA = [
       "A collection of CSS-based visual experiments exploring animations, shapes, and creative UI effects, with occasional JavaScript.",
     year: "2025",
     liveUrl: "https://css-arts-gallery.moamalalaa.com",
-    repoUrl: "https://github.com/Moamal-2000/css-arts-gallery",
+    repoUrl: `https://github.com/${GITHUB_USERNAME}/css-arts-gallery`,
     technologies: ["Next.js", "Sass"],
     id: 4,
   },
@@ -39,7 +41,7 @@ export const OTHER_PROJECTS_DATA = [
     description: `Currently on temporary development pause, with a beta version available for preview.`,
     year: "2025",
     liveUrl: "https://resume-builder.moamalalaa.com",
-    repoUrl: "https://github.com/Moamal-2000/resume-builder",
+    repoUrl: `https://github.com/${GITHUB_USERNAME}/resume-builder`,
     technologies: [
       "Next.js",
       "Sass",

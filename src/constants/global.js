@@ -1,5 +1,6 @@
+export const GITHUB_USERNAME = "Moamal-2000";
 export const GITHUB_API = "https://api.github.com";
-export const MY_REPOS_URL = `${GITHUB_API}/users/Moamal-2000/repos?per_page=100`;
+export const MY_REPOS_URL = `${GITHUB_API}/users/${GITHUB_USERNAME}/repos?per_page=100`;
 
 export const SCROLL_THRESHOLD = 50;
 export const DEBOUNCE_DELAY = 50;

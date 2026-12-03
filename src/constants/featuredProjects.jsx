@@ -1,7 +1,7 @@
 import AnchorLink from "@/components/Shared/AnchorLink/AnchorLink";
+import { GITHUB_USERNAME } from "./global";
 
-export const COD_JUMPING_STATS_REPO_URL =
-  "https://github.com/Moamal-2000/cod-jumping-stats";
+export const COD_JUMPING_STATS_REPO_URL = `https://github.com/${GITHUB_USERNAME}/cod-jumping-stats`;
 
 export const FEATURED_PROJECTS = [
   {
@@ -37,7 +37,7 @@ export const FEATURED_PROJECTS = [
       "I18next",
       "PWA",
     ],
-    repoUrl: "https://github.com/Moamal-2000/e-commerce",
+    repoUrl: `https://github.com/${GITHUB_USERNAME}/e-commerce`,
     previewImg: "/images/avif/e-commercew-project.avif",
     id: 1,
   },
@@ -100,7 +100,7 @@ export const FEATURED_PROJECTS = [
         rigorous optimization, semantic HTML, and full PWA support.
       </p>
     ),
-    repoUrl: "https://github.com/Moamal-2000/tic-tac-toe",
+    repoUrl: `https://github.com/${GITHUB_USERNAME}/tic-tac-toe`,
     previewImg: "/images/avif/advanced-tic-tac-toe.avif",
     technologies: ["Next.js", "Socket.IO", "Zustand", "Sass", "PWA"],
     id: 3,

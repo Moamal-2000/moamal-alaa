@@ -1,3 +1,4 @@
+import { GITHUB_USERNAME } from "./global";
 import { BASE_URL, MY_EMAIL, SITE_TITLE } from "./metadata";
 
 const KNOWS_ABOUT = [
@@ -64,7 +65,7 @@ const PERSONAL_SCHEMA = {
   url: BASE_URL,
   email: MY_EMAIL,
   sameAs: [
-    "https://github.com/Moamal-2000",
+    `https://github.com/${GITHUB_USERNAME}`,
     "https://www.linkedin.com/in/moamal-alaa",
   ],
   knowsAbout: KNOWS_ABOUT,

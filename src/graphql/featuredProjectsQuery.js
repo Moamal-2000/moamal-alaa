@@ -1,5 +1,7 @@
+import { GITHUB_USERNAME } from "@/constants/global";
+
 export const featuredProjectsQuery = `{
-  user(login: "Moamal-2000") {
+  user(login: "${GITHUB_USERNAME}") {
     repositories(first: 100, orderBy: {field: STARGAZERS, direction: DESC}) {
       nodes {
         name
