@@ -1,15 +1,15 @@
-export const CONTRIBUTION_BLACKLIST = [
-  "Amrr-Maherr/TourEg",
-  "Ahmedr6/router-app",
-  "YoussefDybala/Leon-Project",
-  "muqataea/Palestine",
-  "NaderHikaL/Hikal-Company",
-  "ahmedmostafa8/Fetch-Github-Repositories",
-  "bchiang7/halcyon-vscode",
-  "seraprogrammer/portfolio",
-  "kareemokeil/portfolio",
-  "Cjdcoy/j4l-web",
-  "Ahmed-C0der/Travel-Agency",
+export const FEATURED_CONTRIBUTION_REPOS = [
+  "BraveOPotato/NoSignups",
+  "harshjdhv/componentry",
+  "AlfieJones/theme-toggles",
+  "turbostarter/loading-ui",
+  "codse/animata",
+  "1612elphi/delphitools",
+  "Esraa-Dev/Al-Shifa-Clinic",
+  "bgub/bengubler.com",
+  "sfwnisme/frontend-complaint-tickets",
+  "reactive-resume/reactive-resume",
+  "sfwnisme/sfwn.me-",
 ];
 
 export const CONTRIBUTIONS_DESCRIPTIONS = [

@@ -1,19 +1,19 @@
 import {
-  CONTRIBUTION_BLACKLIST,
   CONTRIBUTIONS_CACHE_TAG,
   CONTRIBUTIONS_DESCRIPTIONS,
+  FEATURED_CONTRIBUTION_REPOS,
 } from "@/constants/contributions";
 import { contributionsQuery } from "@/graphql/contributionsQuery";
 import { fetchGithubGraphQL } from "./github/client";
 
 export function filterContributions(contributions) {
   return contributions.filter((contribution) => {
-    const isMyRepo = contribution.url.includes("Moamal-2000");
-    const isBlacklisted = CONTRIBUTION_BLACKLIST.includes(
+    const isAllowed = FEATURED_CONTRIBUTION_REPOS.includes(
       getRepoFullName(contribution),
     );
+    const isMyRepo = contribution.url.includes("Moamal-2000");
 
-    return !isMyRepo && !isBlacklisted;
+    return isAllowed && !isMyRepo;
   });
 }
 
